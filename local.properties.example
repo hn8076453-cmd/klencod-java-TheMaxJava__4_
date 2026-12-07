@@ -1,0 +1,2 @@
+# انسخ هذا الملف إلى local.properties وعدّل المسار على جهازك
+sdk.dir=/path/to/Android/Sdk
